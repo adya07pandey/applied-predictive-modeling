@@ -1,4 +1,4 @@
-# 🤖 AI Tool Usage Prediction
+# 🚀 AI Tool Usage Prediction
 
 > MachineHack Weekly Hackathon
 
@@ -6,7 +6,7 @@ Developed a machine learning pipeline to predict AI tool usage hours from develo
 
 ---
 
-## 🏆 Competition
+## Competition
 
 - **Platform:** MachineHack
 - **Competition:** AI Tool Usage Prediction
