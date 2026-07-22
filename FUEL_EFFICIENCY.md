@@ -1,4 +1,4 @@
-# ⛽ Fuel Efficiency Prediction Challenge
+# 🚀 Fuel Efficiency Prediction Challenge
 
 > MachineHack Weekly Hackathon
 
@@ -17,13 +17,11 @@ Built a machine learning pipeline to predict vehicle fuel efficiency (km/L) usin
 
 # Dataset
 
-- Engine Capacity
-- Fuel Category
-- Owner Count
-- Car Brand
-- Transmission Type
-- Exterior Color
-- Fuel Efficiency (Target)
+The dataset contains vehicle specifications and ownership details used to predict fuel efficiency.
+
+<p align="center">
+  <img src="images/fuel_efficiency.png" alt="Dataset Preview" width="900"/>
+</p>
 
 ---
 
