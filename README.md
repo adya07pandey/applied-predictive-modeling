@@ -6,9 +6,9 @@ This repository contains my MachineHack competition solutions.
 
 | Competition | Solution |
 |-------------|----------|
-|  E-commerce Product Rating Prediction | **This README** |
-|  AI Tool Usage Prediction | [View README](ai_tool_usage.md) |
-|  Fuel Efficiency Prediction | [View README](fuel_efficiency.md) |
+| E-commerce Product Rating Prediction | **This README** |
+| AI Tool Usage Prediction | [View README](TOOL_USAGE.md) |
+| Fuel Efficiency Prediction | [View README](FUEL_EFFICIENCY.md) |
 
 # E-commerce Product Rating Prediction
 
@@ -27,11 +27,11 @@ Built an end-to-end machine learning pipeline to predict e-commerce product rati
 
 # Dataset
 
-- Product Title
-- Store
-- Product Details
-- Category
-- Product Rating (Target)
+The dataset contains product metadata, textual descriptions, and categorical attributes used to predict product ratings.
+
+<p align="center">
+  <img src="images/e-commerce.png" alt="Dataset Preview" width="900"/>
+</p>
 
 ---
 
@@ -157,7 +157,7 @@ Random Forest feature importance identified the most influential features:
 
 ---
 
-# 🛠️ Tech Stack
+# Tech Stack
 
 - Python
 - Pandas
@@ -169,18 +169,6 @@ Random Forest feature importance identified the most influential features:
 - Matplotlib
 - NLTK
 - Regex
-
----
-
-# Repository Structure
-
-```
-├── E-commerce Product Rating Prediction.ipynb
-├── Train.csv
-├── Test.csv
-├── submission.csv
-└── README.md
-```
 
 ---
 
